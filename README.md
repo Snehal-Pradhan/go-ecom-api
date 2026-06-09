@@ -2,7 +2,7 @@
   <img alt="Project Status" src="https://img.shields.io/badge/Project%20Status-Completed%20/%20Stable-success">
 </div>
 <div align="center">
-  <img alt="Go logo" src="public/logo.png" width="35%">
+  <img alt="Go logo" src="public/logo.png" width="25%">
 </div>
 
 <h3 align="center">
