@@ -6,9 +6,9 @@
 </div>
 
 <h3 align="center">
-  Production-Level Go HTTP API.
+  Production-grade Go HTTP API.
   <br/>
-  Clean Architecture, SQLC, PostgreSQL — A Reference Implementation for Building Real-World Services.
+  SQLC & PostgreSQL — A Reference Implementation for Production
 </h3>
 
 <p align="center">
